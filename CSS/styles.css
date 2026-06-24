@@ -1,0 +1,221 @@
+/* ESTILOS GENERALES */
+/* Reset básico para eliminar márgenes y paddings por defecto */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', Playfair-Display;
+}
+
+/* Fondo y estilo de texto general */
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9; /* base del código 1 */
+}
+
+/* HEADER */
+/* Encabezado fijo, con flexbox */
+.header {
+    background: #CF7A9D; /* color del 1 */
+    color: white; /* texto blanco del 1 */
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+.logo h1 {
+    font-size: 1.8rem;
+}
+
+/* NAV */
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+.nav ul li a {
+    color: white; /* estilo del 1 */
+    text-decoration: none;
+    margin-left: 2rem;
+    transition: color 0.3s;
+}
+.nav ul li a:hover {
+    color: #3D2922; /* hover del 1 */
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    /* mezcla de ambos: primero local, pero dejo opción de cambiar a online */
+    background: url('https://images.unsplash.com/photo-1609126979532-0f514232d1a8?q=80&w=2338&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 80px; /* Compensa el header fixed */
+}
+.hero-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #F7579C;
+}
+.hero-content p {
+    font-size: 1.2rem;
+    color: #F7579C; /* del 1 */
+    margin-bottom: 2rem;
+}
+
+/* BOTONES GENERALES */
+.btn {
+    display: inline-block;
+    background: #D971B2; /* color del 1 */
+    color: white;        /* texto blanco del 1 */
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background: #FFD9FA;
+}
+
+/* CONFIGURACIONES DE LOS BOTONES DE FILTRO (del código 2, faltaba en el 1) */
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.filter-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    min-width: 120px;
+}
+.filter-btn:hover {
+    background: #dc639e;
+    color: #fff;
+    transform: translateY(-2px);
+}
+.filter-btn.active {
+    background: #dc639e;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* MENÚ */
+.menu {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.menu h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+.menu-category {
+    margin-bottom: 3rem;
+}
+.menu-category h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #444;
+}
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+.menu-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.menu-item h3 {
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.menu-item span {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+
+/* AQUI VAMOS AGREGAR LOS ESTILOS PARA LOS SLIDES*/
+
+/* Estilos para el slider */
+/* Three image containers (use 25% for four, and 50% for two, etc) */
+.column {
+  float: left;
+  width: 33.33%;
+  padding: 5px;
+}
+
+/* Clear floats after image containers */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+
+/* ASIDE */
+.aside {
+    background: #eee;
+    padding: 2rem;
+    margin: 2rem;
+    border-radius: 10px;
+}
+.aside h3 {
+    margin-bottom: 1rem;
+}
+
+/* FOOTER */
+.footer {
+    background: #CF7A9D;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+.footer address {
+    font-style: normal;
+    margin-top: 1rem;
+}
+.footer a {
+    color: #69473A;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+    }
+    .nav ul {
+        margin-top: 1rem;
+    }
+    .nav ul li a {
+        margin-left: 1rem;
+    }
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+}

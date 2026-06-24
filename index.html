@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- Primero iniciamos el programa indicando que el documento será en español-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="copyright" content="© 2025 Diana De la Cruz">
+    <meta name="keywords" content="Comida, Entrada, Alimentos">
+    <meta name="author" content="Diana De la Cruz">
+   
+    <!-- Agregaremos el nombre del título que aparecerá en el navegador y enlazamos con el archivo de css para darle un estilo a la página-->
+    <title>Huequito Bakery | Postres y Tradición</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/facicon.ico">
+</head>
+<body>
+
+<!-- Ahora seguimos con el encabezado principal y agregamos un logo y el menú de navegación -->
+    <header class="header">
+        <div class="logo">
+
+            <!-- Aquí agregamos el nombre del restaurante y seguido el eslogan que queremos mostrar de forma más pequeña y debajo del nombre-->
+            <h1> Huequito Bakery</h1>
+            <p>Siempre hay un huequito para el postre</p>
+        </div>
+
+        <!-- después agregamos la barra de navegación con enlaces hacia otras funciones; agregamos las secciones que queramos tener-->
+        <nav class="nav">
+             <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="https://forms.gle/MTmqVhpPiG8QBVAV9">Reservas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Ahora sigue el contenido principal de la página web e iniciamos con una sección de bienvenida y un botón que dirige directamente a las reservas-->
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>Bienvenidos a Huequito Bakery</h2>
+                <p>Descubre nuestro sabor tradicional con ingredientes frescos</p>
+                <a href="https://forms.gle/MTmqVhpPiG8QBVAV9" class="btn">Reservar</a>
+                <a href="https://forms.gle/MTmqVhpPiG8QBVAV9" class="btn">Shop</a>
+            </div>
+        </section>
+
+        <!-- Después agregamos una sección más abajo del menú con filtros y botones para filtrarlo por categorías-->
+
+        <section id="menu" class="menu">
+            <h2>Nuestro menú</h2>
+
+            <!-- Botones de filtrado -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">Todo</button>
+                <button class="filter-btn" data-category="postres">Postres</button>
+                <button class="filter-btn" data-category="bebidas">Bebidas</button>
+                <button class="filter-btn" data-category="especialidades">Especialidades</button>
+                
+            </div>
+
+            <!-- Contenedor para los items del menú -->
+            <div class="menu-items">
+                <!-- data-category : Atributo personalizado para filtrar con js.
+                 Se accede con: element.dataset.category. -->
+            </div>
+        </section>
+
+    <div class="row" > 
+    
+    <div class="column">
+    <img src="Imagenes/jesse-gardner-yX5jQqNBS3o-unsplash.jpg" alt="imagen restaurante 1" style="width:80%; height:20%;">
+    </div>
+
+    <div class="column">
+    <img src="Imagenes/img2.jpg" alt="imagen restaurante 2" style="width:80%; height:20%;">
+  </div>
+
+  <div class="column">
+    <img src="Imagenes/img1.jpg" alt="imagen restaurante 3" style="width:80%; height:20%;">
+  </div>
+
+</div> 
+
+    </main>
+
+    <!-- Después agregamos una barra lateral para poner promociones-->
+    <aside class="aside">
+        <h3>Promociones</h3>
+        <p>Jueves de 2x1 en media docena de roles surtidos</p>
+        <!-- Ejemplo extra del otro código -->
+        <p>Miércoles: en la compra de un cheesecake te regalamos un cupcake</p>
+    </aside>
+
+    <!-- Y al final de la página agregamos un pie de página con los datos de contacto y un enlace para llamar directamente-->
+<footer id="contacto" class="footer">
+       <div class="footer-content">
+        <!--
+          <footer>: Pie de página con información de contacto, copyright, etc.
+          - Puede usarse también al final de <article> o <section>.
+        -->
+        <address>
+            <!--
+              <address>: Información de contacto (física, email, teléfono).
+              - Los navegadores/SEO lo asocian a datos de ubicación.
+            -->
+
+            <a href="https://maps.app.goo.gl/o7wvyPeQVMAsoiAU6" target="_blank" rel="noreference noopener">
+                Av juarez km25 Edo mex, mexico </a>
+
+           <br>
+            Teléfono: <a href="tel:+52 5525390298">+52 5525390298</a>
+            <!-- 
+              href="tel:+123456789": Enlace para llamar desde móviles.
+            -->
+        </address>
+        <!-- Copyright -->
+        <p class="copyright">&copy; 2025 Huequito Bakery</p>
+        
+        <!-- Redes sociales -->
+        <div class="social">
+            <a href="https://www.facebook.com/profile.php?id=100008580013445&locale=es_LA" aria-label="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/huequitobakery/" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/diana-de-la-cruz-ruiz-395b6b381/" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+      </div>
+    </footer>
+
+     <!-- Script para interacción -->
+     <script src="js/script.js"></script>
+</body>
+</html>
